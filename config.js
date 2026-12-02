@@ -1,0 +1,1 @@
+window.EVERHOME_CONFIG = { supabaseUrl: 'https://hucmgtwniynrwiupaywp.supabase.co', supabaseAnonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh1Y21ndHduaXlucndpdXBheXdwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYxOTYyMDQsImV4cCI6MjExMTc3MjIwNH0.BckXOi986hPOL7dhO_8kSYAbiXF0F6GocErjaKO5bfI', vapidPublicKey: 'sb_publishable_Xmw05J2-F0C9I4_tfuA3iA_1XbmWGh7' };
